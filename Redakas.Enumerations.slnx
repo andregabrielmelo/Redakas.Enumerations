@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Redakas.Enumerations/Redakas.Enumerations.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Redakas.Enumerations.Tests/Redakas.Enumerations.Tests.csproj" />
+  </Folder>
+</Solution>
